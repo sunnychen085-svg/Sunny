@@ -1,0 +1,178 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Noto Serif SC", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-cjk: "Noto Serif SC", "Songti SC", "SimSun", serif;
+}
+
+:root {
+  --paper-canvas: #F8F5EE;
+  --paper-surface: #FDFBF7;
+  --paper-muted: #EFEAE0;
+  --ink-primary: #1E1C1A;
+  --ink-secondary: #57524B;
+  --ink-muted: #7C756B;
+  --ink-line: #DCD4C6;
+  --seal-red: #A83226;
+  --seal-red-hover: #8C271D;
+}
+
+html.dark {
+  color-scheme: dark;
+  --paper-canvas: #161412;
+  --paper-surface: #1F1C19;
+  --paper-muted: #292520;
+  --ink-primary: #F2ECE1;
+  --ink-secondary: #C8BFB2;
+  --ink-muted: #9A9083;
+  --ink-line: #3B352E;
+  --seal-red: #D45849;
+  --seal-red-hover: #B94436;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--paper-canvas);
+    color: var(--ink-primary);
+  }
+
+  h1, h2, .font-editorial {
+    font-family: var(--font-serif);
+  }
+}
+
+.font-cjk {
+  font-family: var(--font-cjk);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   Mực Đêm Giang Nam (Archival Ink-Scroll Dark Mode)
+   Maps every warm archival Xuan-paper palette utility seamlessly onto dark ink
+   surfaces so all 6 views remain museum-grade with crisp contrast.
+   ========================================================================== */
+html.dark .bg-\[\#F8F5EE\],
+html.dark .bg-\[\#F8F5EE\]\/95,
+html.dark .hover\:bg-\[\#F8F5EE\]:hover {
+  background-color: #161412 !important;
+}
+
+html.dark .bg-\[\#FDFBF7\],
+html.dark .bg-\[\#FDFBF7\]\/95,
+html.dark .bg-\[\#FDFBF7\]\/92,
+html.dark .bg-\[\#FDFBF7\]\/90,
+html.dark .bg-\[\#FDFBF7\]\/80 {
+  background-color: #1F1C19 !important;
+}
+
+html.dark .bg-\[\#FAF7F0\],
+html.dark .bg-\[\#FAF7F0\]\/70,
+html.dark .hover\:bg-\[\#FAF7F0\]:hover {
+  background-color: #25211D !important;
+}
+
+html.dark .bg-\[\#EFEAE0\],
+html.dark .bg-\[\#F3EEE4\],
+html.dark .bg-\[\#F3EDE0\],
+html.dark .bg-\[\#ECE6DA\],
+html.dark .hover\:bg-\[\#EFEAE0\]:hover {
+  background-color: #2B2621 !important;
+}
+
+html.dark .bg-\[\#EBE5D9\] {
+  background-color: #2A2520 !important;
+}
+
+html.dark .bg-\[\#FDF2F0\] {
+  background-color: #2F1D1A !important;
+}
+
+html.dark .text-\[\#1E1C1A\],
+html.dark .hover\:text-\[\#1E1C1A\]:hover {
+  color: #F2ECE1 !important;
+}
+
+html.dark .text-\[\#3D3934\] {
+  color: #DDD5C9 !important;
+}
+
+html.dark .text-\[\#57524B\] {
+  color: #BEB5A8 !important;
+}
+
+html.dark .text-\[\#7C756B\],
+html.dark .text-\[\#9B9284\] {
+  color: #9A9083 !important;
+}
+
+html.dark .text-\[\#A83226\],
+html.dark .hover\:text-\[\#A83226\]:hover,
+html.dark .group:hover .group-hover\:text-\[\#A83226\] {
+  color: #E06A5B !important;
+}
+
+html.dark .text-\[\#266554\] {
+  color: #5EC2A6 !important;
+}
+
+html.dark .border-\[\#DCD4C6\],
+html.dark .border-\[\#EAE2D3\],
+html.dark .border-\[\#EFEAE0\],
+html.dark .divide-\[\#DCD4C6\] > :not(:first-child),
+html.dark .divide-\[\#EAE2D3\] > :not(:first-child),
+html.dark .divide-\[\#EFEAE0\] > :not(:first-child) {
+  border-color: #3A342D !important;
+}
+
+html.dark .placeholder\:text-\[\#9B9284\]::placeholder {
+  color: #7E7569 !important;
+}
+
+html.dark .from-\[\#F4EFE4\] {
+  --tw-gradient-from: #221E1A;
+}
+
+html.dark .via-\[\#ECE5D5\] {
+  --tw-gradient-via: #1C1916;
+}
+
+html.dark .to-\[\#E3D9C5\] {
+  --tw-gradient-to: #161412;
+}
+
+/* Subtle archival scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--paper-muted);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C7BEB0;
+  border-radius: 9999px;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #4A433B;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A89E8E;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

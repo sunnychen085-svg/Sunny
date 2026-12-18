@@ -1,0 +1,57 @@
+,,,,,,,,,
+,TÊN THƯƠNG TRẠM,CẤU THÀNH THƯƠNG TRẠM,BUÔN BÁN TRONG THƯƠNG TRẠM,,,,,,
+,,,,,,,,,
+,,,VỐN,LỢI NHUẬN TỔNG (ĐƠN VỊ: XU),TÍNH COST KHÔNG BAO GỒM SỨC NGƯỜI VÀ GIỜ,LỢI NHUẬN/ GIỜ/ NGƯỜI,NGUỒN CUNG,Tỷ lệ tiêu hao càng lớn càng mất nhiều tài nguyên,
+,"KIẾN TÀI THƯƠNG TRẠM
+(Thương trạm vật liệu xây dựng)","2 cửa hàng (cấp 4) nội thất
+2 cửa hàng (cấp 4) gạch lát
+2 cửa hàng (cấp 4) giấy dán cửa sổ","Cần 8 giờ, 5 nhân công, vốn 3300 xu, 1330 ván",12000,"7516,3","187,91",ỨNG THIÊN,"0,13",
+,,,"Cần 8 giờ, 5 nhân công, vốn 3300 xu, 800 đất sét",13400,7468,"186,7",ỨNG THIÊN,"13,96",
+,,,"Cần 12 giờ, 5 nhân công, vốn 5000 xu, 1300 than gỗ",24000,12708,"211,8",TÔ CHÂU,"1,19",
+,,,"Cần 12 giờ, 5 nhân công, vốn 5000 xu, 1000 vải dầu",32750,13270,"221,17",ỨNG THIÊN,"137,04",
+,"TIỆN DÂN THƯƠNG TRẠM
+(Thương trạm đồ dùng tiện lợi)","2 cửa hàng (cấp 4) quần áo
+2 cửa hàng (cấp 4) hiệu thuốc
+2 cửa hàng (cấp 4) dầu","Cần 8 giờ, 5 nhân công, vốn 3300 xu, 1330 cơm",12550,"8518,5","212,96",ỨNG THIÊN,"0,11",
+,,,"Cần 8 giờ, 5 nhân công, vốn 3300 xu, 660 quần áo",13800,8850,"221,25",ỨNG THIÊN,"0,17",
+,,,"Cần 12 giờ, 5 nhân công, vốn 5000 xu, 1000 thảo dược",19300,11960,"199,33",TÔ CHÂU,"12,22",
+,,,"Cần 12 giờ, 5 nhân công, vốn 5000 xu, 1000 quả dầu",23450,12040,"200,67",ỨNG THIÊN,"66,19",
+,"ĐẶC SẢN THƯƠNG TRẠM
+(Thương trạm sản vật đặc trưng)","2 cửa hàng (cấp 4) đèn lồng
+2 cửa hàng (cấp 4) quạt xếp
+2 cửa hàng (cấp 4) quạt tròn","Cần 8 giờ, 5 nhân công, vốn 3300 xu, 1000 trúc",11050,5350,"133,75",HÀNG CHÂU,"9,66",
+,,,"Cần 8 giờ, 5 nhân công, vốn 3300 xu, 660 tranh thêu",15450,9807,"245,18",TÔ CHÂU,"2,92",
+,,,"Cần 12 giờ, 5 nhân công, vốn 5000 xu, 1000 quạt xếp",30450,12476,"207,93",HÀNG CHÂU,"79,77",
+,,,"Cần 12 giờ, 5 nhân công, vốn 5000 xu, 1000 quạt tròn",33650,11919,"198,65",HÀNG CHÂU,"139,55",
+,"VĂN HÓA THƯƠNG TRẠM
+(Thương trạm buôn bán đồ văn hóa)","2 cửa hàng (cấp 4) tranh
+2 cửa hàng (cấp 4) đồ sứ
+2 cửa hàng (cấp 4) dù","Cần 8 giờ, 5 nhân công, vốn 3300 xu, 1000  ",16750,,,,,
+,,,"Cần 8 giờ, 5 nhân công, vốn 3300 xu, 660 ",15700,,,,,
+,,,"Cần 12 giờ, 5 nhân công, vốn 5000 xu, 1000 ",26200,,,,,
+,,,"Cần 12 giờ, 5 nhân công, vốn 5000 xu, 1000",38300,,,,,
+,"PHỔ THÔNG THƯƠNG TRẠM
+(Thương trạm buôn bán trà)",X,"Cần 4 giờ 12 phút, 3 nhân công, vốn 1340 xu",3000,1660,"131,75",,"0,11",
+,,,"Cần 5 giờ 36 phút, 4 nhân công, vốn 1780 xu",4000,2220,"99,11",,"0,15",
+,,,"Cần 7 giờ, 5 nhân công, vốn 2230 xu",5000,2770,"79,14",,"0,19",
+,,,"Cần 12 giờ, 4 nhân công, vốn 5000 xu, 1000 trà",24250,11750,"24,08",HÀNG CHÂU,"62,75",
+,,,,,,,,,
+,LOẠI THƯƠNG TRẠM,LOẠI CỬA HIỆU,THÔNG TIN BUÔN BÁN CAO NHẤT,LỢI NHUẬN TỔNG,LỢI NHUẬN RÒNG,LỢI NHUẬN/ GIỜ/ NGƯỜI,T,C,Tỷ lệ tiêu hao càng lớn càng mất nhiều tài nguyên
+,"KIẾN TÀI THƯƠNG TRẠM
+(Thương trạm vật liệu xây dựng)",Cửa hàng nội thất,"4 giờ, 2 nhân công, vốn 140",600,460,"57,5","0,8","0,23","0,19"
+,,Cửa hàng gạch lát,"3 giờ, 3 nhân công, vốn 250",1100,850,"94,44","0,49","0,3","0,11"
+,,Cửa hàng giấy dán cửa sổ,"4 giờ, 4 nhân công, vốn 380",1700,1320,"82,5","0,56","0,22","0,13"
+,"TIỆN DÂN THƯƠNG TRẠM
+(Thương trạm đồ dùng tiện lợi)",Cửa hàng quần áo,"4 giờ, 3 nhân công, vốn 230",1000,770,"64,17","0,72","0,23","0,17"
+,,Hiệu thuốc,"2 giờ 30 phút, 3 nhân công, vốn 320",1400,1080,144,"0,32","0,23","0,07"
+,,Cửa hàng dầu,"2 giờ, 5 nhân công, vốn 360",1600,1240,124,"0,38","0,23","0,08"
+,"ĐẶC SẢN THƯƠNG TRẠM
+(Thương trạm sản vật đặc trưng)",Cửa hàng đèn lồng,"3 giờ, 3 nhân công, vốn 770 xu",1000,230,"25,56","0,54","0,77","0,42"
+,,Cửa hàng quạt xếp,"2 giờ 30 phút, 4 nhân công, vốn 340",1500,1160,116,"0,4","0,23","0,09"
+,,Cửa hàng quạt tròn,"2 giờ 30 phút, 5 nhân công, vốn 360",1600,1240,"99,2","0,47","0,23","0,11"
+,"VĂN HÓA THƯƠNG TRẠM
+(Thương trạm buôn bán đồ văn hóa)",Tiệm tranh,"90 phút, 3 nhân công, vốn 160",700,540,120,"0,39","0,23","0,09"
+,,Cửa hàng đồ sứ,"4 giờ, 4 nhân công, vốn 270",1200,930,"58,13","0,8","0,23","0,18"
+,,Cửa hàng dù,"5 giờ, 5 nhân công, vốn 400",1800,1400,56,"0,83","0,22","0,19"
+,"PHỔ THÔNG THƯƠNG TRẠM
+(Thương trạm buôn bán trà)",Cửa hàng bán trà,"1 giờ 30 phút, 5 nhân công, vốn 320",1050,1480,"197,33","0,25","0,18","0,04"

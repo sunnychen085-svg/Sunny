@@ -1,0 +1,6 @@
+{
+  "name": "Giang Nam Đồ Lục — 江南百景圖",
+  "description": "Tra cứu mạng lưới quan hệ nhân vật, tìm đường kết nối và tối ưu phân bổ thành phố trong Giang Nam Bách Cảnh Đồ (江南百景圖), tích hợp dữ liệu từ Biligame Wiki.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
